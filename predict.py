@@ -1,6 +1,3 @@
-# ===============================
-# CLI App: Student Pass Prediction
-# ===============================
 
 import argparse
 import pandas as pd
